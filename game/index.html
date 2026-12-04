@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emberlight Drift — Chart the Kestrel Reach</title>
+<link rel="icon" href="data:,">
+<style>
+  html, body { margin: 0; padding: 0; background: #05070f; height: 100%; overflow: hidden; }
+  #app { position: fixed; inset: 0; }
+  #app canvas { display: block; }
+  #fallback {
+    position: fixed; inset: 0; display: none; place-items: center;
+    color: #f4e8c8; background: #05070f; font: 16px/1.5 "Trebuchet MS", Verdana, sans-serif;
+    text-align: center; padding: 24px;
+  }
+</style>
+<script type="importmap">
+  { "imports": { "pixi.js": "./vendor/pixi.min.mjs" } }
+</script>
+</head>
+<body>
+<div id="app"></div>
+<div id="fallback"><div>Emberlight Drift needs WebGL and JavaScript.<br>Open this page in desktop Chrome.</div></div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
